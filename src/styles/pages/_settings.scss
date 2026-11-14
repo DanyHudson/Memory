@@ -174,12 +174,12 @@
     &__summary {
         position: relative;
         display: flex;
-        //     align-items: center;
+        align-items: center;
+        padding: 0.9rem 1rem;
+        gap: 1rem;
         //     justify-content: space-between;
-        //     gap: 1rem;
-        //     padding: 0.9rem 1rem;
         //     background: rgba(0, 0, 0, 0.06);
-        //     border-radius: 0.2rem;
+        
     }
 
     &__summary::before {
@@ -190,14 +190,14 @@
         width: 100%;
         height: 100%;
         // background: rgba(0, 0, 0, 0.06);
-        background: pink;
+        // // background: pink;
         border-radius: 0.2rem;
         z-index: 1;
     }
 
     // &__summary:hover {
-    //     transform: scaleX(1.05);
-    // }
+    // transform: scaleX(1.05);
+    //  }
 
 
 
