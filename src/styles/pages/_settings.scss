@@ -179,7 +179,7 @@
         gap: 1rem;
         //     justify-content: space-between;
         // background: rgba(0, 0, 0, 0.06);
-        
+
     }
 
     &__summary::before {
@@ -197,7 +197,7 @@
     }
 
     &__summary:has(&__start-button:hover)::before {
-    transform: scaleX(1.01);
+        transform: scaleX(1.01);
     }
 
     &__summary-list {
@@ -247,18 +247,24 @@
         transform-origin: left center;
         transition: transform 0.2s ease-in-out;
         font-family: $font-family-display;
+        font-size: 1rem;
 
-    .button__icon {
-        inline-size: 1rem;
-        block-size: 1rem;
-        flex-shrink: 0;
-        object-fit: contain;
-        // border: 1px solid blue;
-    }
+        .button__icon {
+            inline-size: 1rem;
+            block-size: 1rem;
+            flex-shrink: 0;
+            object-fit: contain;
+            // border: 1px solid blue;
 
-    &:hover {
-        transform: scaleX(1.05) scaleY(1.05);
-    }
+        }
+
+        &:hover {
+            transform: scaleX(1.05) scaleY(1.05);
+
+            .button__icon {
+                transform: rotate(-18deg);
+            }
+        }
 
     }
 
